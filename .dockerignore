@@ -1,0 +1,54 @@
+# Build artifacts
+
+build/
+bin/
+out/
+.gradle/
+_.class
+_.jar
+_.war
+_.ear
+
+# IDE files
+
+.idea/
+.vscode/
+_.iml
+_.ipr
+\*.iws
+.classpath
+.project
+.settings/
+.apt_generated/
+
+# Version control
+
+.git/
+.gitignore
+.gitattributes
+
+# CI/CD
+
+.github/
+
+# Environment files
+
+.env
+.env.local
+.env.prod
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Documentation
+
+README.md
+\*.md
+
+# Docker files
+
+Dockerfile
+docker-compose.yml
+.dockerignore
